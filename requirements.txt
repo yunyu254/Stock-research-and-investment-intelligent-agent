@@ -1,0 +1,28 @@
+# API and config
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic-settings>=2.3.4
+
+# Database and tasks
+sqlalchemy>=2.0.30
+alembic>=1.13.1
+psycopg[binary]>=3.2.1
+redis>=5.0.4
+pgvector==0.2.5
+
+# Data and integrations
+akshare>=1.14.0
+baostock>=0.8.9
+httpx>=0.27.0
+openai>=1.35.0
+pyyaml>=6.0.1
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Model stack
+# pyqlib==0.9.3 # Requires Python < 3.11 and C++ Build Tools on Windows
+torch>=2.0.0
+transformers>=4.37.0
+accelerate>=0.26.0
+sentence-transformers>=2.2.2
+# magic-pdf[full]==0.6.1 # MinerU (Commented out for initial venv setup)

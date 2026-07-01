@@ -1,0 +1,25 @@
+profiles:
+  "688981":
+    sector: "晶圆代工"
+    themes: ["半导体", "国产替代", "先进制程"]
+    upstream: ["设备", "材料", "硅片"]
+    downstream: ["手机", "汽车电子", "AI 芯片"]
+    peer_codes: ["300502", "600276"]
+    opposing_themes: ["价格竞争", "出口限制"]
+    macro_drivers: ["产业政策", "利率", "风险偏好"]
+  "300502":
+    sector: "光通信"
+    themes: ["算力", "AI 网络", "高速光模块"]
+    upstream: ["芯片", "封装", "光器件"]
+    downstream: ["云厂商", "交换机", "数据中心"]
+    peer_codes: ["688981"]
+    opposing_themes: ["资本开支放缓", "价格竞争"]
+    macro_drivers: ["海外需求", "风险偏好"]
+  "600276":
+    sector: "创新药"
+    themes: ["创新药", "临床进展", "商业化"]
+    upstream: ["研发投入", "临床试验", "原料药"]
+    downstream: ["医院", "医保", "国际市场"]
+    peer_codes: ["688981"]
+    opposing_themes: ["集采", "审批延迟"]
+    macro_drivers: ["政策", "汇率", "风险偏好"]

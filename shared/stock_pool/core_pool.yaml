@@ -1,0 +1,29 @@
+securities:
+  - security_code: "688981"
+    security_name: "SMIC"
+    exchange: "SSE"
+    market_type: "A_SHARE"
+    industry_level1: "Semiconductor"
+    industry_level2: "Foundry"
+    is_core_pool: true
+  - security_code: "300502"
+    security_name: "Eoptolink"
+    exchange: "SZSE"
+    market_type: "A_SHARE"
+    industry_level1: "Optical Communication"
+    industry_level2: "Optical Module"
+    is_core_pool: true
+  - security_code: "600276"
+    security_name: "Hengrui"
+    exchange: "SSE"
+    market_type: "A_SHARE"
+    industry_level1: "Healthcare"
+    industry_level2: "Innovative Drug"
+    is_core_pool: true
+  - security_code: "000001"
+    security_name: "SSE Composite"
+    exchange: "SSE"
+    market_type: "INDEX"
+    industry_level1: "Index"
+    industry_level2: "Benchmark"
+    is_core_pool: true
